@@ -35,7 +35,7 @@
 
 ## Currently contributing to
 
-<p><strong>30 merged PRs across 9 open source projects.</strong></p>
+<p><strong>40 merged PRs across 13 open source projects.</strong></p>
 
 <table>
   <tr>
@@ -51,9 +51,9 @@
       <strong><a href="https://github.com/opensandbox-group/OpenSandbox">OpenSandbox</a></strong>&nbsp;
       <a href="https://github.com/opensandbox-group/OpenSandbox/stargazers"><img src="https://img.shields.io/github/stars/opensandbox-group/OpenSandbox?style=flat-square&amp;label=stars&amp;labelColor=30363d&amp;color=30363d" alt="OpenSandbox GitHub stars" height="18"></a>
       <br><br>
-      Sped up pooled Pod event handling and sandbox file searches, kept the scheduler from contacting terminating Pods, and bounded Python SDK health probe waits. Added OTLP/gRPC metrics export and Ingress connection pool tuning.
+      Reduced memory allocations for terminal replay buffers and background log responses. Sped up pooled Pod event handling and sandbox file searches, tightened scheduling and health checks, and added OTLP/gRPC metrics export and Ingress connection pool tuning.
       <br><br>
-      <a href="https://github.com/opensandbox-group/OpenSandbox/pulls?q=is%3Apr+author%3AHazenix+is%3Amerged">View 7 merged PRs →</a>
+      <a href="https://github.com/opensandbox-group/OpenSandbox/pulls?q=is%3Apr+author%3AHazenix+is%3Amerged">View 9 merged PRs →</a>
     </td>
   </tr>
   <tr>
@@ -72,6 +72,24 @@
       Sped up URL matching for batch resource commits and fixed cleanup of query extraction process trees on macOS, Linux, and Windows.
       <br><br>
       <a href="https://github.com/NevaMind-AI/memU/pulls?q=is%3Apr+author%3AHazenix+is%3Amerged">View 2 merged PRs →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/AlexStocks/getty">Getty</a></strong>&nbsp;
+      <a href="https://github.com/AlexStocks/getty/stargazers"><img src="https://img.shields.io/github/stars/AlexStocks/getty?style=flat-square&amp;label=stars&amp;labelColor=30363d&amp;color=30363d" alt="Getty GitHub stars" height="18"></a>
+      <br><br>
+      Hardened TCP frame decoding, made UDP receive limits safe to update concurrently, and paced WebSocket reconnects after short-lived connections.
+      <br><br>
+      <a href="https://github.com/AlexStocks/getty/pulls?q=is%3Apr+author%3AHazenix+is%3Amerged">View 3 merged PRs →</a>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/apache/incubator-seata-go">Apache Seata Go</a></strong>&nbsp;
+      <a href="https://github.com/apache/incubator-seata-go/stargazers"><img src="https://img.shields.io/github/stars/apache/incubator-seata-go?style=flat-square&amp;label=stars&amp;labelColor=30363d&amp;color=30363d" alt="Apache Seata Go GitHub stars" height="18"></a>
+      <br><br>
+      Preallocated Getty RPC write buffers using the encoded frame size to avoid growing the buffer during writes.
+      <br><br>
+      <a href="https://github.com/apache/incubator-seata-go/pull/1237">View PR #1237 →</a>
     </td>
   </tr>
   <tr>
@@ -105,9 +123,9 @@
       <strong><a href="https://github.com/wechatsync/Wechatsync">Wechatsync</a></strong>&nbsp;
       <a href="https://github.com/wechatsync/Wechatsync/stargazers"><img src="https://img.shields.io/github/stars/wechatsync/Wechatsync?style=flat-square&amp;label=stars&amp;labelColor=30363d&amp;color=30363d" alt="Wechatsync GitHub stars" height="18"></a>
       <br><br>
-      Added Markdown draft sync for Alibaba Cloud Developer Community, including image uploads and a link to edit the new draft.
+      Added Markdown draft sync for Alibaba Cloud Developer Community. Preserved LaTeX equations in Zhihu drafts and clarified WeChat draft sync error <code>200004</code>.
       <br><br>
-      <a href="https://github.com/wechatsync/Wechatsync/pull/238">View PR #238 →</a>
+      <a href="https://github.com/wechatsync/Wechatsync/pulls?q=is%3Apr+author%3AHazenix+is%3Amerged">View 3 merged PRs →</a>
     </td>
   </tr>
   <tr>
@@ -118,6 +136,24 @@
       Clarified campus network login results, fixed URL encoding for credentials in Shell and OpenWrt, and added log rotation for Node.js.
       <br><br>
       <a href="https://github.com/barkure/CSU-Net-Portal/pull/12">View PR #12 →</a>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/maximem-ai/maximem_synap_core">Synap Core</a></strong>&nbsp;
+      <a href="https://github.com/maximem-ai/maximem_synap_core/stargazers"><img src="https://img.shields.io/github/stars/maximem-ai/maximem_synap_core?style=flat-square&amp;label=stars&amp;labelColor=30363d&amp;color=30363d" alt="Synap Core GitHub stars" height="18"></a>
+      <br><br>
+      Fixed memory ingestion so malformed or truncated extraction replies trigger retries instead of silently completing the job.
+      <br><br>
+      <a href="https://github.com/maximem-ai/maximem_synap_core/pull/70">View PR #70 →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/builder-group/abstand">Abstand</a></strong>&nbsp;
+      <a href="https://github.com/builder-group/abstand/stargazers"><img src="https://img.shields.io/github/stars/builder-group/abstand?style=flat-square&amp;label=stars&amp;labelColor=30363d&amp;color=30363d" alt="Abstand GitHub stars" height="18"></a>
+      <br><br>
+      Added a desktop action that uses an existing Block Intention as a template for a new one.
+      <br><br>
+      <a href="https://github.com/builder-group/abstand/pull/56">View PR #56 →</a>
     </td>
     <td width="50%"></td>
   </tr>
