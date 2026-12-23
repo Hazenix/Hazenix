@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub Insights for @Hazenix and annual contribution calendar" width="850" height="718" viewBox="0 0 850 718">
   <title>GitHub Insights for @Hazenix</title>
-  <desc>1585 contributions in the last year, 322 stars, 5 day streak. Rank A-.</desc>
+  <desc>1586 contributions in the last year, 322 stars, 5 day streak. Rank A-.</desc>
   <style>
     .mi-name { animation: mi-nameIn 0.9s ease-out both; }
     .mi-underline { animation: mi-barX 0.9s ease-out 0.3s both; transform-box: fill-box; }
@@ -53,8 +53,8 @@
           <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:0.05" />
         </linearGradient>
       </defs>
-      <path d="M 0 90 L 0 60.6 L 25.5 75.2 L 50.9 56.3 L 76.4 50 L 101.8 53.6 L 127.3 63.3 L 152.7 67.9 L 178.2 60.9 L 203.6 80.5 L 229.1 73 L 254.5 15 L 280 52.6 L 280 90 Z" fill="url(#headerArea-1g44tk)" />
-      <path class="mi-chart" d="M 0 60.6 L 25.5 75.2 L 50.9 56.3 L 76.4 50 L 101.8 53.6 L 127.3 63.3 L 152.7 67.9 L 178.2 60.9 L 203.6 80.5 L 229.1 73 L 254.5 15 L 280 52.6" fill="none" stroke="#58a6ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 0 90 L 0 60.6 L 25.5 75.2 L 50.9 56.3 L 76.4 50 L 101.8 53.6 L 127.3 63.3 L 152.7 67.9 L 178.2 60.9 L 203.6 80.5 L 229.1 73 L 254.5 15 L 280 52.4 L 280 90 Z" fill="url(#headerArea-1g44tk)" />
+      <path class="mi-chart" d="M 0 60.6 L 25.5 75.2 L 50.9 56.3 L 76.4 50 L 101.8 53.6 L 127.3 63.3 L 152.7 67.9 L 178.2 60.9 L 203.6 80.5 L 229.1 73 L 254.5 15 L 280 52.4" fill="none" stroke="#58a6ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
       <circle cx="0" cy="60.6" r="3" fill="#58a6ff" stroke="#161b22" stroke-width="1.5" />
       <circle cx="25.5" cy="75.2" r="3" fill="#58a6ff" stroke="#161b22" stroke-width="1.5" />
       <circle cx="50.9" cy="56.3" r="3" fill="#58a6ff" stroke="#161b22" stroke-width="1.5" />
@@ -66,7 +66,7 @@
       <circle cx="203.6" cy="80.5" r="3" fill="#58a6ff" stroke="#161b22" stroke-width="1.5" />
       <circle cx="229.1" cy="73" r="3" fill="#58a6ff" stroke="#161b22" stroke-width="1.5" />
       <circle cx="254.5" cy="15" r="3" fill="#58a6ff" stroke="#161b22" stroke-width="1.5" />
-      <circle cx="280" cy="52.6" r="4.5" fill="#58a6ff" stroke="#161b22" stroke-width="1.5" />
+      <circle cx="280" cy="52.4" r="4.5" fill="#58a6ff" stroke="#161b22" stroke-width="1.5" />
       <g transform="translate(0, 104)">
         <text x="0" y="0" font-size="9" fill="#8b949e" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="middle">Jan '26</text>
         <text x="101.8" y="0" font-size="9" fill="#8b949e" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="middle">May '26</text>
@@ -94,12 +94,12 @@
         <text x="230" y="12" font-size="14" font-weight="600" fill="#c9d1d9" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="end" letter-spacing="0.2">322</text>
       </g>
       <g transform="translate(0, 27)">
-        <title>Contributions (12mo): 1,585</title>
+        <title>Contributions (12mo): 1,586</title>
         <g transform="translate(0, 0) scale(1)">
           <path fill="#34d399" d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z" />
         </g>
         <text x="26" y="12" font-size="13" fill="#8b949e" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" letter-spacing="0.3">Contributions (12mo)</text>
-        <text x="230" y="12" font-size="14" font-weight="600" fill="#c9d1d9" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="end" letter-spacing="0.2">1,585</text>
+        <text x="230" y="12" font-size="14" font-weight="600" fill="#c9d1d9" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="end" letter-spacing="0.2">1,586</text>
       </g>
       <g transform="translate(0, 54)">
         <title>Pull Requests (12mo): 81</title>
@@ -153,11 +153,11 @@
       </defs>
       <rect x="0" y="0" width="329" height="12" rx="6" fill="#0d1117" />
       <g class="mi-bar" clip-path="url(#langBar-1g44tk)">
-        <rect x="0" y="0" width="122.8" height="12" fill="#41b883" stroke="#161b22" stroke-width="1.5" />
-        <rect x="122.8" y="0" width="96.2" height="12" fill="#b07219" stroke="#161b22" stroke-width="1.5" />
-        <rect x="219" y="0" width="36.9" height="12" fill="#f1e05a" stroke="#161b22" stroke-width="1.5" />
-        <rect x="255.9" y="0" width="23.3" height="12" fill="#3572A5" stroke="#161b22" stroke-width="1.5" />
-        <rect x="279.1" y="0" width="20.3" height="12" fill="#e34c26" stroke="#161b22" stroke-width="1.5" />
+        <rect x="0" y="0" width="122.7" height="12" fill="#41b883" stroke="#161b22" stroke-width="1.5" />
+        <rect x="122.7" y="0" width="96.3" height="12" fill="#b07219" stroke="#161b22" stroke-width="1.5" />
+        <rect x="219" y="0" width="37" height="12" fill="#f1e05a" stroke="#161b22" stroke-width="1.5" />
+        <rect x="255.9" y="0" width="23.2" height="12" fill="#3572A5" stroke="#161b22" stroke-width="1.5" />
+        <rect x="279.2" y="0" width="20.2" height="12" fill="#e34c26" stroke="#161b22" stroke-width="1.5" />
         <rect x="299.4" y="0" width="17.2" height="12" fill="#3178c6" stroke="#161b22" stroke-width="1.5" />
         <rect x="316.6" y="0" width="6.2" height="12" fill="#c6538c" stroke="#161b22" stroke-width="1.5" />
         <rect x="322.8" y="0" width="6.2" height="12" fill="#663399" stroke="#161b22" stroke-width="1.5" />
@@ -165,10 +165,10 @@
     </g>
     <g transform="translate(24, 92)">
       <g transform="translate(0, 0)">
-        <title>Vue 36.0%</title>
+        <title>Vue 35.9%</title>
         <circle cx="6" cy="7" r="5" fill="#41b883" />
         <text x="20" y="11" font-size="12" font-weight="500" fill="#c9d1d9" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" letter-spacing="0.3">Vue</text>
-        <text x="155" y="11" font-size="12" fill="#8b949e" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="end" letter-spacing="0.2">36.0%</text>
+        <text x="155" y="11" font-size="12" fill="#8b949e" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="end" letter-spacing="0.2">35.9%</text>
       </g>
       <g transform="translate(0, 27)">
         <title>JavaScript 10.8%</title>
@@ -216,7 +216,7 @@
   </g>
   <g class="mi-card mi-d3" transform="translate(40, 390)">
     <g transform="translate(0, 0)">
-      <title>Total contributions: 1,694</title>
+      <title>Total contributions: 1,695</title>
       <rect x="0" y="0" width="246" height="140" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1" stroke-opacity="0.85" />
       <rect x="105" y="14" width="36" height="36" rx="10" fill="#58a6ff" opacity="0.12" />
       <g transform="translate(123, 24)">
@@ -225,7 +225,7 @@
         </g>
       </g>
       <text x="123" y="74" text-anchor="middle" font-size="26" font-weight="700" fill="#58a6ff" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" letter-spacing="-0.2">
-          1,694
+          1,695
         </text>
       <text x="123" y="98" text-anchor="middle" font-size="12" font-weight="600" fill="#8b949e" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" letter-spacing="0.3">
           Total Contributions
@@ -488,6 +488,7 @@
     <rect style="fill:#c6e48b;shape-rendering:crispedges;" data-score="1" data-date="2026-12-02" x="615" y="56" width="10" height="10" />
     <rect style="fill:#c6e48b;shape-rendering:crispedges;" data-score="1" data-date="2026-12-09" x="627" y="56" width="10" height="10" />
     <rect style="fill:#c6e48b;shape-rendering:crispedges;" data-score="1" data-date="2026-12-16" x="639" y="56" width="10" height="10" />
+    <rect style="fill:#eeeeee;shape-rendering:crispedges;" data-score="0" data-date="2026-12-23" x="651" y="56" width="10" height="10" />
     <rect style="fill:#c6e48b;shape-rendering:crispedges;" data-score="1" data-date="2025-12-25" x="27" y="68" width="10" height="10" />
     <rect style="fill:#c6e48b;shape-rendering:crispedges;" data-score="1" data-date="2026-01-01" x="39" y="68" width="10" height="10" />
     <rect style="fill:#c6e48b;shape-rendering:crispedges;" data-score="1" data-date="2026-01-08" x="51" y="68" width="10" height="10" />
