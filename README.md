@@ -35,7 +35,7 @@
 
 ## Currently contributing to
 
-<p><strong>40 merged PRs across 13 open source projects.</strong></p>
+<p><strong>57 merged PRs across 14 open source projects.</strong></p>
 
 <table>
   <tr>
@@ -43,17 +43,17 @@
       <strong><a href="https://github.com/milind-soni/OpenMausBot">OpenMausBot</a></strong>&nbsp;
       <a href="https://github.com/milind-soni/OpenMausBot/stargazers"><img src="https://img.shields.io/github/stars/milind-soni/OpenMausBot?style=flat-square&amp;label=stars&amp;labelColor=30363d&amp;color=30363d" alt="OpenMausBot GitHub stars" height="18"></a>
       <br><br>
-      Added conversation forks and a <code>/fork</code> command, configurable OpenRouter models for memory upkeep, bot usage reporting, and support for larger Vault secrets. Improved Bot Library file lookups, message history, automation sync, Linux updates, and workspace export recovery.
+      Added conversation forking, configurable memory models, per-bot usage reporting, and larger Vault secrets. Improved message search, conversation lists, and routine summaries. Fixed Unicode recall, Markdown previews, text-to-speech, and reminder time parsing.
       <br><br>
-      <a href="https://github.com/milind-soni/OpenMausBot/pulls?q=is%3Apr+author%3AHazenix+is%3Amerged">View 11 merged PRs →</a>
+      <a href="https://github.com/milind-soni/OpenMausBot/pulls?q=is%3Apr+author%3AHazenix+is%3Amerged">View 18 merged PRs →</a>
     </td>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/opensandbox-group/OpenSandbox">OpenSandbox</a></strong>&nbsp;
       <a href="https://github.com/opensandbox-group/OpenSandbox/stargazers"><img src="https://img.shields.io/github/stars/opensandbox-group/OpenSandbox?style=flat-square&amp;label=stars&amp;labelColor=30363d&amp;color=30363d" alt="OpenSandbox GitHub stars" height="18"></a>
       <br><br>
-      Reduced memory allocations for terminal replay buffers and background log responses. Sped up pooled Pod event handling and sandbox file searches, tightened scheduling and health checks, and added OTLP/gRPC metrics export and Ingress connection pool tuning.
+      Reduced allocations in terminal replay and log streaming, sped up Pod event handling and sandbox file search, and improved scheduling and health checks. Added OTLP/gRPC metrics export, Ingress connection pool tuning, CLI file line ranges, and scoped-egress warnings for Vault writes.
       <br><br>
-      <a href="https://github.com/opensandbox-group/OpenSandbox/pulls?q=is%3Apr+author%3AHazenix+is%3Amerged">View 9 merged PRs →</a>
+      <a href="https://github.com/opensandbox-group/OpenSandbox/pulls?q=is%3Apr+author%3AHazenix+is%3Amerged">View 11 merged PRs →</a>
     </td>
   </tr>
   <tr>
@@ -155,7 +155,14 @@
       <br><br>
       <a href="https://github.com/builder-group/abstand/pull/56">View PR #56 →</a>
     </td>
-    <td width="50%"></td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/exchange-core/exchange-core">exchange-core</a></strong>&nbsp;
+      <a href="https://github.com/exchange-core/exchange-core/stargazers"><img src="https://img.shields.io/github/stars/exchange-core/exchange-core?style=flat-square&amp;label=stars&amp;labelColor=30363d&amp;color=30363d" alt="exchange-core GitHub stars" height="18"></a>
+      <br><br>
+      Fixed journal replay sequencing and command ordering, hardened order book snapshots, and corrected matcher event comparisons and user lifecycle callbacks. Removed boxing from binary report decoding and isolated state hash results between queries.
+      <br><br>
+      <a href="https://github.com/exchange-core/exchange-core/pulls?q=is%3Apr+author%3AHazenix+is%3Amerged">View 8 merged PRs →</a>
+    </td>
   </tr>
 </table>
 
