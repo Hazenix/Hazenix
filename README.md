@@ -20,18 +20,19 @@
 
 ---
 
-## Work Experience
-
-<a href="https://ghfind.com/u/hazenix?ref=badge"><img align="right" width="360" src="https://ghfind.com/api/card/mini/hazenix?variant=radar&amp;lang=zh" alt="Hazenix 的 GitHub Roast 评分卡"></a>
-
-**Xiaohongshu** · International Search & Agents\
-*Backend Engineering Intern*
-
-**ByteDance** · ByteCloud Agent Infrastructure\
-*Backend Engineering Intern*
-
-**Gapasea** · Marketing Platform\
-*Full-Stack Engineering Intern*
+<table width="100%">
+  <tr>
+    <td width="44%" valign="top">
+      <h2>Work Experience</h2>
+      <p><strong>Xiaohongshu</strong> · International Search &amp; Agents<br><em>Backend Engineering Intern</em></p>
+      <p><strong>ByteDance</strong> · ByteCloud Agent Infrastructure<br><em>Backend Engineering Intern</em></p>
+      <p><strong>Gapasea</strong> · Marketing Platform<br><em>Full-Stack Engineering Intern</em></p>
+    </td>
+    <td width="56%" align="center" valign="middle">
+      <a href="https://ghfind.com/u/hazenix?ref=badge"><img width="360" src="https://ghfind.com/api/card/mini/hazenix?variant=radar&amp;lang=zh" alt="Hazenix 的 GitHub Roast 评分卡"></a>
+    </td>
+  </tr>
+</table>
 
 ---
 
