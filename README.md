@@ -22,7 +22,7 @@
 
 ## Work Experience
 
-<a href="https://ghfind.com/u/hazenix?ref=badge"><img align="right" width="400" src="https://ghfind.com/api/card/mini/hazenix?variant=radar&amp;lang=zh" alt="Hazenix 的 GitHub Roast 评分卡"></a>
+<a href="https://ghfind.com/u/hazenix?ref=badge"><img align="right" width="380" src="https://ghfind.com/api/card/mini/hazenix?variant=radar&amp;lang=zh" alt="Hazenix 的 GitHub Roast 评分卡"></a>
 
 **Xiaohongshu** · International Search & Agents\
 *Backend Engineering Intern*
