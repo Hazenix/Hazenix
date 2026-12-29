@@ -35,6 +35,10 @@
 
 ---
 
+## Research
+
+[Planar Euclidean minimum spanning trees](https://github.com/Hazenix/planar-emst-lower-bound/releases/tag/v0.3.0-review) · An AI-assisted research draft proposing the computer-assisted lower bound β₂ > 0.644813217. Independent review is welcome, especially on the Poisson exploration argument in §5.4.
+
 ## Currently contributing to
 
 <p><strong>57 merged PRs across 14 open source projects.</strong></p>
